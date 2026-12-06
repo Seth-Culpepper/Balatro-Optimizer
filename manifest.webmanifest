@@ -1,0 +1,9 @@
+{
+  "name": "Balatro Optimizer",
+  "short_name": "Balatro Opt",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#11131a",
+  "theme_color": "#171923",
+  "icons": []
+}
